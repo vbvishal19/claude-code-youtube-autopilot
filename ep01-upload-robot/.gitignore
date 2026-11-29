@@ -1,0 +1,9 @@
+client_secret*.json
+token.json
+upload_log.txt
+*.mp4
+*.mov
+*.jpg
+*.png
+__pycache__/
+.venv/
