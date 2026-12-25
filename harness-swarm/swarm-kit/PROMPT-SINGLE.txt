@@ -1,0 +1,1 @@
+﻿Read BRIEF.md and do the whole job yourself, one step after another: site\index.html, then site\packing.html, then REVIEW.md. When all three exist, run: powershell -ExecutionPolicy Bypass -File check.ps1 and fix anything that says FAIL.

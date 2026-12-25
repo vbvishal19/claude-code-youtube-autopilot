@@ -1,0 +1,10 @@
+﻿Read BRIEF.md. You are the lead of a small team of three AI tools. Do not do all of it yourself.
+1. You write site\index.html yourself.
+2. Hand site\packing.html to Codex by running this command in PowerShell (wait for it to finish):
+   codex exec --sandbox workspace-write --skip-git-repo-check "Read data\trip.json. Write site\packing.html: a plain HTML packing checklist with tick boxes (input type=checkbox), grouped under each family member's name, at least 8 items each, suited to their age and the trip activities. Write only that file."
+3. Once index.html exists, hand REVIEW.md to Gemini by running this command in PowerShell (wait for it to finish; if Google says the model is busy it retries by itself, so be patient):
+   $env:GEMINI_CLI_TRUST_WORKSPACE='true'; gemini -m gemini-3.5-flash --approval-mode yolo -p "Review site\index.html against data\trip.json: wrong dates, wrong totals, missing activities, anything misleading. Write REVIEW.md. First line must be 'Verdict: PASS' or 'Verdict: FAIL', then a bullet list of findings. Write only REVIEW.md."
+   Start the Codex and Gemini commands together if you can (Gemini only needs index.html). If REVIEW.md exists and starts with a Verdict line but the Gemini command is still running 30 seconds later, stop that Gemini process and carry on.
+4. Then run: powershell -ExecutionPolicy Bypass -File check.ps1 and fix anything that says FAIL. If the Gemini verdict is FAIL, fix index.html and say what changed.
+
+

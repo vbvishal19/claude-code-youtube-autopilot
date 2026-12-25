@@ -1,0 +1,23 @@
+﻿{
+  "trip": "Lakeside cabin weekend",
+  "start": "2027-07-09",
+  "end": "2027-07-12",
+  "budget": 900,
+  "family": [
+    {"name": "Mia", "age": 9},
+    {"name": "Leo", "age": 6},
+    {"name": "Mum", "age": 38},
+    {"name": "Dad", "age": 40}
+  ],
+  "activities": [
+    {"name": "Drive to the lake", "date": "2027-07-09", "cost": 40},
+    {"name": "Cabin check-in and campfire", "date": "2027-07-09", "cost": 25},
+    {"name": "Kayak hire", "date": "2027-07-10", "cost": 120},
+    {"name": "Fishing for beginners", "date": "2027-07-10", "cost": 60},
+    {"name": "Forest trail picnic", "date": "2027-07-11", "cost": 45},
+    {"name": "Mini golf", "date": "2027-07-11", "cost": 70},
+    {"name": "Cabin rental", "date": "2027-07-09", "cost": 620},
+    {"name": "Ice cream stop", "date": "2027-07-12", "cost": 30},
+    {"name": "Fireworks night", "date": "2027-07-13", "cost": 130}
+  ]
+}
